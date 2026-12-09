@@ -663,6 +663,18 @@
       "service_type": "1980",
       "status": "done",
       "created_at": "2026-12-02T18:25:47"
+    },
+    {
+      "id": "c_1796817339950_52",
+      "nickname": "猪头辣妹",
+      "gender": "女",
+      "birth_date": "1999-06-16",
+      "birth_time": "16:10",
+      "birth_city": "甘肃省兰州市城关区",
+      "current_city": "意大利米兰",
+      "service_type": "1980",
+      "status": "pending",
+      "created_at": "2026-12-09T19:55:39"
     }
   ]
 }
